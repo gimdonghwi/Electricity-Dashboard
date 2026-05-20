@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (private / large)
+data/*.h5
+data/*.hdf5
+data/*.csv
+data/*.parquet
+data/*.pkl
+data/*.npy
+data/*.npz
+!data/README.md
+
+# Model binaries (large artifacts)
+# Use **/ to cover the 'nilm models/' subdirectory and any future subdirs
+models/**/*.pkl
+models/**/*.txt
+models/**/*.h5
+models/**/*.pt
+models/**/*.onnx
+# Also catch files placed directly under models/
+models/*.pkl
+models/*.txt
+models/*.h5
+models/*.pt
+models/*.onnx
+!models/README.md
+!models/**/README.md
+
+# Local path configs
+configs/paths.yaml
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+*.swp
+
+# Logs / outputs
+*.log
+claude/

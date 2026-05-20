@@ -1,0 +1,20 @@
+# Copy this file to paths.yaml and fill in the paths for your local setup.
+# paths.yaml is in .gitignore — never commit it with real paths.
+
+# Root directory where HDF5 data files live
+DATA_DIR: "/path/to/your/data"
+
+# Where to write trained model artifacts (defaults to repo/models/ if omitted)
+MODELS_DIR: "/path/to/your/models"
+
+# Where to write figure / HTML outputs (defaults to repo/assets/ if omitted)
+OUT_DIR: "/path/to/your/output"
+
+# Path to the pre-processed metadata CSV produced by 01_preprocessing_pipeline.ipynb
+META_CSV: "/path/to/your/data/ELECTRIC_META.csv"
+
+# Expected HDF5 filenames inside DATA_DIR:
+#   forecasting_house_data.h5   — 15-min downsampled, 55 households, 7 channels
+#   house_data.h5               — 1-Hz raw + fridge sub-meter
+#   rice_cooker_house_data.h5   — 1-Hz raw + rice-cooker sub-meter
+#   tv_house_data.h5            — 1-Hz raw + TV sub-meter
